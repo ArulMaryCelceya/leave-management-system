@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/70 backdrop-blur border border-white/30 shadow-soft;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-brand-blue-600 text-white hover:bg-brand-blue-700;
+  }
+  .btn-green {
+    @apply btn bg-brand-green-600 text-white hover:bg-brand-green-700;
+  }
+  .btn-ghost {
+    @apply btn bg-white hover:bg-slate-100 border border-slate-200;
+  }
+  .card {
+    @apply rounded-2xl bg-white shadow-soft border border-slate-100;
+  }
+  .input {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-blue-200 focus:border-brand-blue-400;
+  }
+  .textarea {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-blue-200 focus:border-brand-blue-400;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-1 text-xs font-semibold;
+  }
+  .badge-pending {
+    @apply badge bg-amber-100 text-amber-800;
+  }
+  .badge-approved {
+    @apply badge bg-emerald-100 text-emerald-800;
+  }
+  .badge-rejected {
+    @apply badge bg-rose-100 text-rose-800;
+  }
+}
